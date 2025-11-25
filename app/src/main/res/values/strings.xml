@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">RosarioFederoAngel_ExamenNoviembre_B</string>
+    <string name="textoBienvenida">Bienvenido a la app!!</string>
+    <string name="textContraseña">Introduce la contraseña</string>
+    <string name="textoNombre">Introduce el nombre</string>
+    <string name="hintNombre">Nombre</string>
+    <string name="hintContra">Contraseña</string>
+    <string name="btnRegistrar">Resgistrar</string>
+    <string-array name="nombres">
+        <item>FiestaNueva</item>
+        <item>Comelon</item>
+        <item>El meson meson</item>
+    </string-array>
+</resources>
